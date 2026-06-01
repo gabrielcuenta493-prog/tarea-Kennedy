@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sopa de Letras Interactiva</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 SOPA DE LETRAS</h1>
+        
+        <div class="game-info">
+            <div class="words-to-find">
+                <h3>📝 Palabras a encontrar:</h3>
+                <ul>
+                    <li><input type="checkbox" id="word-java" class="word-check"> <label for="word-java">JAVA</label></li>
+                    <li><input type="checkbox" id="word-python" class="word-check"> <label for="word-python">PYTHON</label></li>
+                    <li><input type="checkbox" id="word-html" class="word-check"> <label for="word-html">HTML</label></li>
+                    <li><input type="checkbox" id="word-css" class="word-check"> <label for="word-css">CSS</label></li>
+                    <li><input type="checkbox" id="word-ruby" class="word-check"> <label for="word-ruby">RUBY</label></li>
+                </ul>
+            </div>
+            
+            <div class="instructions">
+                <h3>🎮 Cómo jugar:</h3>
+                <p>1. Busca las palabras en la sopa de letras</p>
+                <p>2. Haz clic en las celdas para marcarlas</p>
+                <p>3. Marca el checkbox cuando encuentres toda la palabra</p>
+                <p>4. ¡Completa todas las palabras para ganar!</p>
+            </div>
+        </div>
+        
+        <div class="word-search-container">
+            <div class="grid">
+                <!-- Fila 1 -->
+                <div class="cell" data-letter="J">
+                    <input type="checkbox" id="cell-0-0" class="cell-check">
+                    <label for="cell-0-0">J</label>
+                </div>
+                <div class="cell" data-letter="A">
+                    <input type="checkbox" id="cell-0-1" class="cell-check">
+                    <label for="cell-0-1">A</label>
+                </div>
+                <div class="cell" data-letter="V">
+                    <input type="checkbox" id="cell-0-2" class="cell-check">
+                    <label for="cell-0-2">V</label>
+                </div>
+                <div class="cell" data-letter="A">
+                    <input type="checkbox" id="cell-0-3" class="cell-check">
+                    <label for="cell-0-3">A</label>
+                </div>
+                <div class="cell" data-letter="X">
+                    <input type="checkbox" id="cell-0-4" class="cell-check">
+                    <label for="cell-0-4">X</label>
+                </div>
+                <div class="cell" data-letter="Y">
+                    <input type="checkbox" id="cell-0-5" class="cell-check">
+                    <label for="cell-0-5">Y</label>
+                </div>
+                <div class="cell" data-letter="Z">
+                    <input type="checkbox" id="cell-0-6" class="cell-check">
+                    <label for="cell-0-6">Z</label>
+                </div>
+                <div class="cell" data-letter="W">
+                    <input type="checkbox" id="cell-0-7" class="cell-check">
+                    <label for="cell-0-7">W</label>
+                </div>
+                <div class="cell" data-letter="K">
+                    <input type="checkbox" id="cell-0-8" class="cell-check">
+                    <label for="cell-0-8">K</label>
+                </div>
+                <div class="cell" data-letter="M">
+                    <input type="checkbox" id="cell-0-9" class="cell-check">
+                    <label for="cell-0-9">M</label>
+                </div>
+
+                <!-- Fila 2 -->
+                <div class="cell" data-letter="P">
+                    <input type="checkbox" id="cell-1-0" class="cell-check">
+                    <label for="cell-1-0">P</label>
+                </div>
+                <div class="cell" data-letter="Y">
+                    <input type="checkbox" id="cell-1-1" class="cell-check">
+                    <label for="cell-1-1">Y</label>
+                </div>
+                <div class="cell" data-letter="T">
+                    <input type="checkbox" id="cell-1-2" class="cell-check">
+                    <label for="cell-1-2">T</label>
+                </div>
+                <div class="cell" data-letter="H">
+                    <input type="checkbox" id="cell-1-3" class="cell-check">
+                    <label for="cell-1-3">H</label>
+                </div>
+                <div class="cell" data-letter="O">
+                    <input type="checkbox" id="cell-1-4" class="cell-check">
+                    <label for="cell-1-4">O</label>
+                </div>
+                <div class="cell" data-letter="N">
+                    <input type="checkbox" id="cell-1-5" class="cell-check">
+                    <label for="cell-1-5">N</label>
+                </div>
+                <div class="cell" data-letter="F">
+                    <input type="checkbox" id="cell-1-6" class="cell-check">
+                    <label for="cell-1-6">F</label>
+                </div>
+                <div class="cell" data-letter="G">
+                    <input type="checkbox" id="cell-1-7" class="cell-check">
+                    <label for="cell-1-7">G</label>
+                </div>
+                <div class="cell" data-letter="H">
+                    <input type="checkbox" id="cell-1-8" class="cell-check">
+                    <label for="cell-1-8">H</label>
+                </div>
+                <div class="cell" data-letter="J">
+                    <input type="checkbox" id="cell-1-9" class="cell-check">
+                    <label for="cell-1-9">J</label>
+                </div>
+
+                <!-- Fila 3 -->
+                <div class="cell" data-letter="H">
+                    <input type="checkbox" id="cell-2-0" class="cell-check">
+                    <label for="cell-2-0">H</label>
+                </div>
+                <div class="cell" data-letter="T">
+                    <input type="checkbox" id="cell-2-1" class="cell-check">
+                    <label for="cell-2-1">T</label>
+                </div>
+                <div class="cell" data-letter="M">
+                    <input type="checkbox" id="cell-2-2" class="cell-check">
+                    <label for="cell-2-2">M</label>
+                </div>
+                <div class="cell" data-letter="L">
+                    <input type="checkbox" id="cell-2-3" class="cell-check">
+                    <label for="cell-2-3">L</label>
+                </div>
+                <div class="cell" data-letter="R">
+                    <input type="checkbox" id="cell-2-4" class="cell-check">
+                    <label for="cell-2-4">R</label>
+                </div>
+                <div class="cell" data-letter="T">
+                    <input type="checkbox" id="cell-2-5" class="cell-check">
+                    <label for="cell-2-5">T</label>
+                </div>
+                <div class="cell" data-letter="Y">
+                    <input type="checkbox" id="cell-2-6" class="cell-check">
+                    <label for="cell-2-6">Y</label>
+                </div>
+                <div class="cell" data-letter="U">
+                    <input type="checkbox" id="cell-2-7" class="cell-check">
+                    <label for="cell-2-7">U</label>
+                </div>
+                <div class="cell" data-letter="I">
+                    <input type="checkbox" id="cell-2-8" class="cell-check">
+                    <label for="cell-2-8">I</label>
+                </div>
+                <div class="cell" data-letter="O">
+                    <input type="checkbox" id="cell-2-9" class="cell-check">
+                    <label for="cell-2-9">O</label>
+                </div>
+
+                <!-- Fila 4 -->
+                <div class="cell" data-letter="C">
+                    <input type="checkbox" id="cell-3-0" class="cell-check">
+                    <label for="cell-3-0">C</label>
+                </div>
+                <div class="cell" data-letter="S">
+                    <input type="checkbox" id="cell-3-1" class="cell-check">
+                    <label for="cell-3-1">S</label>
+                </div>
+                <div class="cell" data-letter="S">
+                    <input type="checkbox" id="cell-3-2" class="cell-check">
+                    <label for="cell-3-2">S</label>
+                </div>
+                <div class="cell" data-letter="B">
+                    <input type="checkbox" id="cell-3-3" class="cell-check">
+                    <label for="cell-3-3">B</label>
+                </div>
+                <div class="cell" data-letter="N">
+                    <input type="checkbox" id="cell-3-4" class="cell-check">
+                    <label for="cell-3-4">N</label>
+                </div>
+                <div class="cell" data-letter="M">
+                    <input type="checkbox" id="cell-3-5" class="cell-check">
+                    <label for="cell-3-5">M</label>
+                </div>
+                <div class="cell" data-letter="L">
+                    <input type="checkbox" id="cell-3-6" class="cell-check">
+                    <label for="cell-3-6">L</label>
+                </div>
+                <div class="cell" data-letter="K">
+                    <input type="checkbox" id="cell-3-7" class="cell-check">
+                    <label for="cell-3-7">K</label>
+                </div>
+                <div class="cell" data-letter="J">
+                    <input type="checkbox" id="cell-3-8" class="cell-check">
+                    <label for="cell-3-8">J</label>
+                </div>
+                <div class="cell" data-letter="H">
+                    <input type="checkbox" id="cell-3-9" class="cell-check">
+                    <label for="cell-3-9">H</label>
+                </div>
+
+                <!-- Fila 5 -->
+                <div class="cell" data-letter="R">
+                    <input type="checkbox" id="cell-4-0" class="cell-check">
+                    <label for="cell-4-0">R</label>
+                </div>
+                <div class="cell" data-letter="U">
+                    <input type="checkbox" id="cell-4-1" class="cell-check">
+                    <label for="cell-4-1">U</label>
+                </div>
+                <div class="cell" data-letter="B">
+                    <input type="checkbox" id="cell-4-2" class="cell-check">
+                    <label for="cell-4-2">B</label>
+                </div>
+                <div class="cell" data-letter="Y">
+                    <input type="checkbox" id="cell-4-3" class="cell-check">
+                    <label for="cell-4-3">Y</label>
+                </div>
+                <div class="cell" data-letter="C">
+                    <input type="checkbox" id="cell-4-4" class="cell-check">
+                    <label for="cell-4-4">C</label>
+                </div>
+                <div class="cell" data-letter="V">
+                    <input type="checkbox" id="cell-4-5" class="cell-check">
+                    <label for="cell-4-5">V</label>
+                </div>
+                <div class="cell" data-letter="B">
+                    <input type="checkbox" id="cell-4-6" class="cell-check">
+                    <label for="cell-4-6">B</label>
+                </div>
+                <div class="cell" data-letter="N">
+                    <input type="checkbox" id="cell-4-7" class="cell-check">
+                    <label for="cell-4-7">N</label>
+                </div>
+                <div class="cell" data-letter="M">
+                    <input type="checkbox" id="cell-4-8" class="cell-check">
+                    <label for="cell-4-8">M</label>
+                </div>
+                <div class="cell" data-letter="Q">
+                    <input type="checkbox" id="cell-4-9" class="cell-check">
+                    <label for="cell-4-9">Q</label>
+                </div>
+
+                <!-- Filas 6-10 con letras aleatorias -->
+                <div class="cell" data-letter="A"><input type="checkbox" id="cell-5-0" class="cell-check"><label for="cell-5-0">A</label></div>
+                <div class="cell" data-letter="B"><input type="checkbox" id="cell-5-1" class="cell-check"><label for="cell-5-1">B</label></div>
+                <div class="cell" data-letter="C"><input type="checkbox" id="cell-5-2" class="cell-check"><label for="cell-5-2">C</label></div>
+                <div class="cell" data-letter="D"><input type="checkbox" id="cell-5-3" class="cell-check"><label for="cell-5-3">D</label></div>
+                <div class="cell" data-letter="E"><input type="checkbox" id="cell-5-4" class="cell-check"><label for="cell-5-4">E</label></div>
+                <div class="cell" data-letter="F"><input type="checkbox" id="cell-5-5" class="cell-check"><label for="cell-5-5">F</label></div>
+                <div class="cell" data-letter="G"><input type="checkbox" id="cell-5-6" class="cell-check"><label for="cell-5-6">G</label></div>
+                <div class="cell" data-letter="H"><input type="checkbox" id="cell-5-7" class="cell-check"><label for="cell-5-7">H</label></div>
+                <div class="cell" data-letter="I"><input type="checkbox" id="cell-5-8" class="cell-check"><label for="cell-5-8">I</label></div>
+                <div class="cell" data-letter="J"><input type="checkbox" id="cell-5-9" class="cell-check"><label for="cell-5-9">J</label></div>
+
+                <div class="cell" data-letter="K"><input type="checkbox" id="cell-6-0" class="cell-check"><label for="cell-6-0">K</label></div>
+                <div class="cell" data-letter="L"><input type="checkbox" id="cell-6-1" class="cell-check"><label for="cell-6-1">L</label></div>
+                <div class="cell" data-letter="M"><input type="checkbox" id="cell-6-2" class="cell-check"><label for="cell-6-2">M</label></div>
+                <div class="cell" data-letter="N"><input type="checkbox" id="cell-6-3" class="cell-check"><label for="cell-6-3">N</label></div>
+                <div class="cell" data-letter="O"><input type="checkbox" id="cell-6-4" class="cell-check"><label for="cell-6-4">O</label></div>
+                <div class="cell" data-letter="P"><input type="checkbox" id="cell-6-5" class="cell-check"><label for="cell-6-5">P</label></div>
+                <div class="cell" data-letter="Q"><input type="checkbox" id="cell-6-6" class="cell-check"><label for="cell-6-6">Q</label></div>
+                <div class="cell" data-letter="R"><input type="checkbox" id="cell-6-7" class="cell-check"><label for="cell-6-7">R</label></div>
+                <div class="cell" data-letter="S"><input type="checkbox" id="cell-6-8" class="cell-check"><label for="cell-6-8">S</label></div>
+                <div class="cell" data-letter="T"><input type="checkbox" id="cell-6-9" class="cell-check"><label for="cell-6-9">T</label></div>
+
+                <div class="cell" data-letter="U"><input type="checkbox" id="cell-7-0" class="cell-check"><label for="cell-7-0">U</label></div>
+                <div class="cell" data-letter="V"><input type="checkbox" id="cell-7-1" class="cell-check"><label for="cell-7-1">V</label></div>
+                <div class="cell" data-letter="W"><input type="checkbox" id="cell-7-2" class="cell-check"><label for="cell-7-2">W</label></div>
+                <div class="cell" data-letter="X"><input type="checkbox" id="cell-7-3" class="cell-check"><label for="cell-7-3">X</label></div>
+                <div class="cell" data-letter="Y"><input type="checkbox" id="cell-7-4" class="cell-check"><label for="cell-7-4">Y</label></div>
+                <div class="cell" data-letter="Z"><input type="checkbox" id="cell-7-5" class="cell-check"><label for="cell-7-5">Z</label></div>
+                <div class="cell" data-letter="A"><input type="checkbox" id="cell-7-6" class="cell-check"><label for="cell-7-6">A</label></div>
+                <div class="cell" data-letter="B"><input type="checkbox" id="cell-7-7" class="cell-check"><label for="cell-7-7">B</label></div>
+                <div class="cell" data-letter="C"><input type="checkbox" id="cell-7-8" class="cell-check"><label for="cell-7-8">C</label></div>
+                <div class="cell" data-letter="D"><input type="checkbox" id="cell-7-9" class="cell-check"><label for="cell-7-9">D</label></div>
+
+                <div class="cell" data-letter="E"><input type="checkbox" id="cell-8-0" class="cell-check"><label for="cell-8-0">E</label></div>
+                <div class="cell" data-letter="F"><input type="checkbox" id="cell-8-1" class="cell-check"><label for="cell-8-1">F</label></div>
+                <div class="cell" data-letter="G"><input type="checkbox" id="cell-8-2" class="cell-check"><label for="cell-8-2">G</label></div>
+                <div class="cell" data-letter="H"><input type="checkbox" id="cell-8-3" class="cell-check"><label for="cell-8-3">H</label></div>
+                <div class="cell" data-letter="I"><input type="checkbox" id="cell-8-4" class="cell-check"><label for="cell-8-4">I</label></div>
+                <div class="cell" data-letter="J"><input type="checkbox" id="cell-8-5" class="cell-check"><label for="cell-8-5">J</label></div>
+                <div class="cell" data-letter="K"><input type="checkbox" id="cell-8-6" class="cell-check"><label for="cell-8-6">K</label></div>
+                <div class="cell" data-letter="L"><input type="checkbox" id="cell-8-7" class="cell-check"><label for="cell-8-7">L</label></div>
+                <div class="cell" data-letter="M"><input type="checkbox" id="cell-8-8" class="cell-check"><label for="cell-8-8">M</label></div>
+                <div class="cell" data-letter="N"><input type="checkbox" id="cell-8-9" class="cell-check"><label for="cell-8-9">N</label></div>
+
+                <div class="cell" data-letter="O"><input type="checkbox" id="cell-9-0" class="cell-check"><label for="cell-9-0">O</label></div>
+                <div class="cell" data-letter="P"><input type="checkbox" id="cell-9-1" class="cell-check"><label for="cell-9-1">P</label></div>
+                <div class="cell" data-letter="Q"><input type="checkbox" id="cell-9-2" class="cell-check"><label for="cell-9-2">Q</label></div>
+                <div class="cell" data-letter="R"><input type="checkbox" id="cell-9-3" class="cell-check"><label for="cell-9-3">R</label></div>
+                <div class="cell" data-letter="S"><input type="checkbox" id="cell-9-4" class="cell-check"><label for="cell-9-4">S</label></div>
+                <div class="cell" data-letter="T"><input type="checkbox" id="cell-9-5" class="cell-check"><label for="cell-9-5">T</label></div>
+                <div class="cell" data-letter="U"><input type="checkbox" id="cell-9-6" class="cell-check"><label for="cell-9-6">U</label></div>
+                <div class="cell" data-letter="V"><input type="checkbox" id="cell-9-7" class="cell-check"><label for="cell-9-7">V</label></div>
+                <div class="cell" data-letter="W"><input type="checkbox" id="cell-9-8" class="cell-check"><label for="cell-9-8">W</label></div>
+                <div class="cell" data-letter="X"><input type="checkbox" id="cell-9-9" class="cell-check"><label for="cell-9-9">X</label></div>
+            </div>
+        </div>
+        
+        <div class="victory-message" id="victoryMessage"></div>
+        
+        <div class="reset">
+            <button onclick="location.reload()">🔄 Nuevo Juego</button>
+        </div>
+    </div>
+</body>
+</html>
